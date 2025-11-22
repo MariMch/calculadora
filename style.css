@@ -1,0 +1,37 @@
+.fondo{
+    background-image: linear-gradient(to right, #000 40%, transparent 58%), url(imagenesamazon/fondo.jpg);
+    background-position: right;
+    background-size: cover;
+
+}
+.par{
+    margin-top: 30px;
+    font-size: 1.3rem;
+    }
+.bot1{
+    margin-top: 45px;
+}
+.line{ 
+    margin-top: 10px;
+}
+.bot2{
+    margin-top: 10px;
+}
+.par2{
+    font-size: 1.5rem;
+   
+}
+.img{
+    max-width: 800px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    justify-items: flex-start;
+}
+.ult{
+   margin-top: 20px; 
+}
+.img :hover{
+    box-shadow: 2px 2px gray;
+}
